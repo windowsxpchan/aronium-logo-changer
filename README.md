@@ -2,6 +2,10 @@
 
 Replace the Aronium POS logo on the login screen with your own image — without modifying any Aronium files.
 
+| Logo Changer | Aronium login screen with a custom logo |
+|---|---|
+| <img src="docs/app.png" width="320" alt="Aronium Logo Changer window"> | <img src="docs/login.png" width="520" alt="Aronium login screen showing a custom logo"> |
+
 It has two parts:
 
 - **LoginLogo plugin** (`LoginLogo/LoginLogoModule.cs`) – an Aronium module that, when the login screen loads, swaps the built-in logo for `logo.png` from its folder.
