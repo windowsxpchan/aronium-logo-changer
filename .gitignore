@@ -1,0 +1,8 @@
+bin/
+dist/
+obj/
+*.log
+# your own logo used for local testing
+LoginLogo/logo.png
+LoginLogo/logo-height.txt
+New folder/
