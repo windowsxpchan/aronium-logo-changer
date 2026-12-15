@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="64" align="left" alt="">
+
 # Aronium Logo Changer
 
 Replace the Aronium POS logo on the login screen with your own image — without modifying any Aronium files.
